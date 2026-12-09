@@ -5,6 +5,15 @@ Which version fits which Spotify version is also listed in [`versions.json`](ver
 
 ---
 
+## [v1.2.5](https://github.com/Juxnji/moodify/releases/tag/v1.2.5) – 2026-12-09
+
+**Tested with:** Spotify 1.3.6, 1.3.8 to 1.3.13 · Spicetify 2.46.7 · Windows 11
+
+### Spotify 1.3.13
+Moodify works with Spotify 1.3.13 as it is – nothing in the theme had to change. This release only adds 1.3.13 to the list of tested versions, so the installer picks it automatically.
+
+---
+
 ## [v1.2.4](https://github.com/Juxnji/moodify/releases/tag/v1.2.4) – 2026-12-06
 
 **Tested with:** Spotify 1.3.6, 1.3.8 to 1.3.12 · Spicetify 2.46.7 · Windows 11

@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/Juxnji/moodify/releases/latest"><img src="https://img.shields.io/github/v/release/Juxnji/moodify?style=for-the-badge&color=a855f7&label=Moodify" alt="Latest release"></a>
-  <img src="https://img.shields.io/badge/Spotify-1.3.6%20%7C%201.3.8%20to%201.3.12-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Tested with Spotify 1.3.6 and 1.3.8 to 1.3.12">
+  <img src="https://img.shields.io/badge/Spotify-1.3.6%20%7C%201.3.8%20to%201.3.13-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Tested with Spotify 1.3.6 and 1.3.8 to 1.3.13">
   <img src="https://img.shields.io/badge/Spicetify-2.46.7-ff4d8d?style=for-the-badge" alt="Tested with Spicetify 2.46.7">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 and 11">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-3b82f6?style=for-the-badge" alt="MIT License"></a>
@@ -128,7 +128,8 @@ It automatically gets the newest Moodify version that matches your Spotify.
 
 | Moodify | Tested with Spotify | Spicetify | Date |
 |:---:|:---:|:---:|:---:|
-| [**v1.2.4**](https://github.com/Juxnji/moodify/releases/tag/v1.2.4) | 1.3.6, 1.3.8 to 1.3.12 | 2.46.7 | 2026-12-06 |
+| [**v1.2.5**](https://github.com/Juxnji/moodify/releases/tag/v1.2.5) | 1.3.6, 1.3.8 to 1.3.13 | 2.46.7 | 2026-12-09 |
+| [v1.2.4](https://github.com/Juxnji/moodify/releases/tag/v1.2.4) | 1.3.6, 1.3.8 to 1.3.12 | 2.46.7 | 2026-12-06 |
 | [v1.2.3](https://github.com/Juxnji/moodify/releases/tag/v1.2.3) | 1.3.6, 1.3.8 to 1.3.11 | 2.46.7 | 2026-11-27 |
 | [v1.2.2](https://github.com/Juxnji/moodify/releases/tag/v1.2.2) | 1.3.6, 1.3.8, 1.3.9, 1.3.10 | 2.46.7 | 2026-11-18 |
 | [v1.2.1](https://github.com/Juxnji/moodify/releases/tag/v1.2.1) | 1.3.6, 1.3.8, 1.3.9 | 2.46.7 | 2026-11-12 |
