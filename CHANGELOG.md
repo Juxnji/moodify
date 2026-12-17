@@ -5,6 +5,15 @@ Which version fits which Spotify version is also listed in [`versions.json`](ver
 
 ---
 
+## [v1.2.6](https://github.com/Juxnji/moodify/releases/tag/v1.2.6) – 2026-12-17
+
+**Tested with:** Spotify 1.3.6, 1.3.8 to 1.3.14 · Spicetify 2.46.7 · Windows 11
+
+### Spotify 1.3.14
+Moodify works with Spotify 1.3.14 as it is – nothing in the theme had to change, and the light-on-your-PC brake for Spicy Lyrics still works with the newest Spicy Lyrics (6.6.x). This release only adds 1.3.14 to the list of tested versions, so the installer picks it automatically.
+
+---
+
 ## [v1.2.5](https://github.com/Juxnji/moodify/releases/tag/v1.2.5) – 2026-12-09
 
 **Tested with:** Spotify 1.3.6, 1.3.8 to 1.3.13 · Spicetify 2.46.7 · Windows 11
